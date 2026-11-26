@@ -120,7 +120,7 @@ h1, h2, h3, h4 {
 
 .btn-gold-sm {
   width: 100%;
-  padding: 12px 20px;
+  padding: 13px 20px;
   background: transparent;
   border: 1px solid var(--gold-border);
   color: var(--gold-light);
@@ -195,11 +195,11 @@ h1, h2, h3, h4 {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 26px;
 }
 
 .nav-links a {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--text-secondary);
@@ -592,10 +592,41 @@ h1, h2, h3, h4 {
   flex: 1;
 }
 
-.card-content h3 {
-  font-size: 1.25rem;
+.card-title-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.card-title-row h3 {
+  font-size: 1.24rem;
   color: var(--gold-light);
-  margin-bottom: 12px;
+}
+
+.price-tag {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.price-currency {
+  font-size: 0.85rem;
+  color: var(--gold-primary);
+  font-weight: 500;
+}
+
+.price-tag small {
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-left: 4px;
 }
 
 .card-desc {
@@ -710,12 +741,27 @@ h1, h2, h3, h4 {
   transition: opacity 0.3s ease;
 }
 
+.result-top-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 6px;
+}
+
 .result-tag {
   font-size: 0.72rem;
   letter-spacing: 0.2em;
   color: var(--gold-primary);
-  display: block;
-  margin-bottom: 6px;
+}
+
+.result-price {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--gold-light);
+  padding: 2px 10px;
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  border-radius: 2px;
 }
 
 .result-info h3 {
@@ -741,6 +787,210 @@ h1, h2, h3, h4 {
 
 .result-meta em {
   font-style: normal;
+  color: var(--gold-light);
+}
+
+/* Customer Reviews Section */
+.reviews {
+  background-color: var(--bg-surface);
+  border-top: 1px solid rgba(212, 175, 55, 0.1);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.rating-summary {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+  padding: 8px 18px;
+  background: rgba(212, 175, 55, 0.06);
+  border: 1px solid var(--gold-border);
+  border-radius: 99px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.rating-summary .stars {
+  color: var(--gold-primary);
+  letter-spacing: 0.12em;
+}
+
+.rating-summary strong {
+  color: var(--gold-light);
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-bottom: 48px;
+}
+
+.review-card {
+  background: var(--bg-card);
+  border: 1px solid rgba(212, 175, 55, 0.16);
+  border-radius: 4px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  transition: var(--transition);
+}
+
+.review-card:hover {
+  border-color: var(--gold-border);
+  transform: translateY(-4px);
+}
+
+.review-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.review-stars {
+  color: var(--gold-primary);
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+}
+
+.review-variant {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: var(--gold-light);
+  padding: 4px 10px;
+  background: rgba(212, 175, 55, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  border-radius: 2px;
+}
+
+.review-quote {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  font-weight: 300;
+  line-height: 1.7;
+  flex: 1;
+}
+
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(212, 175, 55, 0.12);
+}
+
+.author-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.28), rgba(212, 175, 55, 0.08));
+  border: 1px solid var(--gold-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gold-light);
+  flex-shrink: 0;
+}
+
+.review-author strong {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.review-author small {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+/* Interactive Review Submission Form */
+.review-form-box {
+  background: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  border-radius: 4px;
+  padding: 36px 40px;
+}
+
+.review-form-header {
+  margin-bottom: 24px;
+}
+
+.review-form-header h3 {
+  font-size: 1.35rem;
+  color: var(--gold-light);
+  margin-bottom: 6px;
+}
+
+.review-form-header p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 300;
+}
+
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 0.76rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--bg-obsidian);
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  border-radius: 2px;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--gold-primary);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.form-feedback {
+  font-size: 0.86rem;
   color: var(--gold-light);
 }
 
@@ -883,7 +1133,9 @@ h1, h2, h3, h4 {
 
   .philosophy-grid,
   .product-grid,
-  .footer-grid {
+  .reviews-grid,
+  .footer-grid,
+  .form-row {
     grid-template-columns: 1fr;
   }
 
@@ -924,7 +1176,8 @@ h1, h2, h3, h4 {
     grid-template-columns: 1fr;
   }
 
-  .finder-wrapper {
+  .finder-wrapper,
+  .review-form-box {
     padding: 28px 20px;
   }
 
