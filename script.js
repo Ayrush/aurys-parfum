@@ -31,6 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'Pilihan tepat untuk Anda yang menyukai kehangatan mewah dan memikat. Sentuhan amber, vanilla, dan sandalwood memancarkan pesona dewasa yang elegan sepanjang hari hingga acara spesial.',
       notes: 'Amber, Vanilla, Sandalwood',
       char: 'Warm, Luxurious, Elegant',
+      image: 'assets/golden-hour.jpg',
       perfumeParam: 'AURYS – Golden Hour (Warm Amber)'
     },
     breeze: {
@@ -39,6 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'Dirancang untuk ritme harian yang aktif dan dinamis. Perpaduan citrus, marine notes, dan white musk menghadirkan kesegaran bersih yang ringan untuk kuliah, bekerja, hangout, maupun olahraga.',
       notes: 'Citrus, Marine Notes, White Musk',
       char: 'Fresh, Clean, Energetic',
+      image: 'assets/solar-breeze.jpg',
       perfumeParam: 'AURYS – Solar Breeze (Fresh Aquatic)'
     },
     eternal: {
@@ -47,6 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'Untuk Anda yang ingin meninggalkan jejak karakter berkelas dan sulit dilupakan. Harmonisasi bergamot, cashmere wood, amber, dan musk memberikan aura percaya diri yang timeless.',
       notes: 'Bergamot, Cashmere Wood, Amber, Musk',
       char: 'Sophisticated, Timeless, Unforgettable',
+      image: 'assets/eternal-aura.jpg',
       perfumeParam: 'AURYS – Eternal Aura (Woody Musk)'
     }
   };
@@ -57,6 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const resDesc = document.getElementById('resDesc');
   const resNotes = document.getElementById('resNotes');
   const resChar = document.getElementById('resChar');
+  const resImage = document.getElementById('resImage');
   const resOrderBtn = document.getElementById('resOrderBtn');
 
   moodButtons.forEach(btn => {
@@ -71,6 +75,8 @@ document.addEventListener('DOMContentLoaded', () => {
         resDesc.textContent = data.desc;
         resNotes.textContent = data.notes;
         resChar.textContent = data.char;
+        resImage.src = data.image;
+        resImage.alt = data.title;
         resOrderBtn.setAttribute('data-perfume', data.perfumeParam);
       }
     });
@@ -80,7 +86,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const phoneNumber = '6281288245551';
   document.querySelectorAll('.order-btn').forEach(btn => {
     btn.addEventListener('click', () => {
-      const selectedPerfume = btn.getAttribute('data-perfume') || 'AURYS Eau de Parfum';
+      const selectedPerfume = btn.getAttribute('data-perfume') || 'AURYS Extrait de Parfum';
       const message = encodeURIComponent(
         `Halo AURYS, saya tertarik untuk memesan varian *${selectedPerfume}*. Mohon info ketersediaan dan detail pemesanannya.`
       );

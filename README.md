@@ -1,18 +1,14 @@
-# AURYS — A Signature of Light (Official Brand Website)
+# AURYS — A Signature of Light (Official Brand Website v3)
 
-Website resmi brand parfum unisex **AURYS — A Signature of Light**, dirancang dengan estetika *quiet luxury* (Obsidian Black & Champagne Gold) serta siap di-deploy secara gratis menggunakan **GitHub Pages**.
+Website resmi brand parfum unisex **AURYS — A Signature of Light**, menampilkan foto botol produk resmi Extrait de Parfum (*Golden Hour*, *Solar Breeze*, dan *Eternal Aura*).
 
 ## Struktur Folder
-- `index.html` — Halaman utama website (Hero, Filosofi Brand, Koleksi 3 Varian Parfum, Scent Finder Interaktif, Identitas Brand, dan Kontak).
-- `style.css` — Styling responsif bernuansa hitam-emas elegan.
-- `script.js` — Interaktivitas *Scent Finder*, animasi halus, dan integrasi pemesanan langsung ke WhatsApp (`081288245551`).
+- `index.html` — Halaman utama website.
+- `style.css` — Styling responsif bernuansa Obsidian Black & Champagne Gold.
+- `script.js` — Interaktivitas *Scent Finder* beserta preview foto varian dan integrasi pemesanan langsung ke WhatsApp (`081288245551`).
 - `assets/logo-aurys.jpg` — Logo resmi AURYS.
 - `assets/poster-aurys.png` — Poster kampanye utama AURYS.
-
-## Cara Deploy ke GitHub Pages
-1. Ekstrak seluruh isi file ZIP ini ke dalam satu folder di komputer Anda.
-2. Buat repository baru di GitHub (misalnya bernama `aurys-parfum`), atur visibilitas menjadi **Public**.
-3. Upload semua file (`index.html`, `style.css`, `script.js`, `README.md`, dan folder `assets/`) ke repository tersebut.
-4. Masuk ke menu **Settings** > **Pages** di repository GitHub Anda.
-5. Pada bagian **Build and deployment**, pilih Source: **Deploy from a branch**, lalu pilih branch `main` dan folder `/ (root)`, kemudian klik **Save**.
-6. Tunggu 1–2 menit hingga tautan website aktif muncul di bagian atas halaman Settings > Pages.
+- `assets/collection-trio.jpg` — Foto koleksi lengkap 3 varian parfum AURYS.
+- `assets/golden-hour.jpg` — Foto produk AURYS Golden Hour.
+- `assets/solar-breeze.jpg` — Foto produk AURYS Solar Breeze.
+- `assets/eternal-aura.jpg` — Foto produk AURYS Eternal Aura.
